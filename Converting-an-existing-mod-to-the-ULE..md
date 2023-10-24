@@ -7,5 +7,6 @@ Similarly the filename `ule_options.lua` is used instead of `options.lua`.
 
 **For a mod to detected by the ULE and to show up in its mod menu, it _needs_ to have `ule_main.lua` in its root directory.**
 
+***
 ### Overridden Functions
 These are the default functions of Teardown's modding API that have been overridden by the ULE and as such behave differently.
