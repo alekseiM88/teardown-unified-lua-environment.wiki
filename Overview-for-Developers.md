@@ -72,8 +72,14 @@ There are a few other new functions defined by the ULE, but you probably shouldn
 ### Special Variables Available to ULE-Based Mods
 These are variables that are created by the ULE and are available in a mod's global table.
 
-`ULE_modKey`  
+`ULE_modKey`
 This is this mod's key in the `ULE_mods` table.  
 Remember that the preferred way to simply index into `ULE_mods` is with `ULE_FindMod(name)`
 
-`ULE_modRegistryKey`
+`ULE_modRegistryKey`  
+This string is used in the overridden versions of all of the registry functions to detour `savegame.mod` when it is used.
+
+`ULE_modPath`  
+This is the absolute path to this mod's root directory, prefixed with "RAW:" and ending in a forward slash.  
+You'll want to use this string in place of "MOD/" in functions that use the MOD/LEVEL/RAW: notation. Keep in mind that
+functions that use this notation style assume "MOD/" if nothing is specified, so you'll always need to prefix your relative paths with `ULE_modPath` for them to work in ULE.
