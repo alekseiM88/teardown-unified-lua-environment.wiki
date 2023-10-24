@@ -43,13 +43,24 @@ A mod in ULE can define a variable called `ULE_name` in its respective 'global' 
 the active mods' global tables and, if a global table has a `ULE_name` variable that matches the supplied string, returns the searched for
 mod's actual name, basically its key in the `ULE_mods` table. You should probably avoid trying to access `ULE_mods` directly.
 
+
 `ULE_FindModByULEName(ulename)`  
 Like the above but instead of returning the mod's regular name, it returns the mod's respective global table.
 
+
 `ULE_FindMod(name)`  
 Basically just indexes into the `ULE_mods` table using `name` and returns what is at that index, nil if there isn't anything at that index.
+
 
 `ULE_DestroyMod(name)`  
 `name` is used to index into `ULE_mods`. Calls `ULE_OnDestroy()` function on mod at `name` and then nils out that mod's index.  
 Leaving it to hopefully be garbage collected, although if something else is still referencing it then it won't be.  
 This is a problem, I should really try to fix it at some point.
+
+
+`ULE_InitModListAndDestroySource(context, paths)`  
+By far the most interesting addition. With this you can effectively have mutliple disparite mods as single 'real' mod.  
+`paths` is a table where the keys are the names of the mods you're starting, and the values are the paths relative to the `ule_main.lua` file.
+
+
+There are a few other new functions defined by the ULE, but you probably shouldn't call them yourself.
