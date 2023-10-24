@@ -60,7 +60,8 @@ This is a problem, I should really try to fix it at some point.
 
 `ULE_InitModListAndDestroySource(context, paths)`  
 By far the most interesting addition. With this you can effectively have mutliple disparite mods as single 'real' mod.  
-`paths` is a table where the keys are the names of the mods you're starting, and the values are the Lua file paths relative to the `ule_main.lua` file. Each file pointed to by `paths` is treated like its own `ule_main.lua` file and lives as its own mod.
+`paths` is a table where the keys are the names of the mods you're starting, and the values are the Lua file paths relative to the `ule_main.lua` file. Each file pointed to by `paths` is treated like its own `ule_main.lua` file and lives as its own mod.  
+The filenames in `paths` should not have any non-alphanumeric characters, as the filenames will be used to create their savegame registry keys
 
 
 There are a few other new functions defined by the ULE, but you probably shouldn't call them yourself.
