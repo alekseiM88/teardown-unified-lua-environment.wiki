@@ -22,3 +22,5 @@ It can also now take a function as an optional last argument, this will be calle
 
 All the registry getters and setters have been overridden, now all having an optional first argument for the Lua context.
 This is so `savegame.mod` is automatically detoured like in regular mods, meaning refactoring code only requires adding the new first argument, rather than a bunch of manual string concatenation
+
+This change applies to `ListKeys`, `ClearKey`, and `HasKey` too.
