@@ -35,5 +35,4 @@ All new functions in the ULE are prefixed with "ULE_" and have the rest of their
 
 
 `ULE_Lerp(a, b, t)`  
-
 Function for linear interpolation, I needed it so I could reimplement `SetValue()` but you can use it too if you want.
