@@ -84,7 +84,6 @@ This is the absolute path to this mod's root directory, prefixed with "RAW:" and
 You'll want to use this string in place of "MOD/" in functions that use the MOD/LEVEL/RAW: notation. Keep in mind that
 functions that use this notation style assume "MOD/" if nothing is specified, so you'll always need to prefix your relative paths with `ULE_modPath` for them to work in ULE.
 
-
 `ULE_rawPath`  
 This is just the absolute path to this mod's root directory, with nothing else added to it.  
 You probably don't most use for this, it is mainly here to make deserialization work better.
