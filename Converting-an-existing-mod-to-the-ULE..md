@@ -14,7 +14,7 @@ Most of these now require the Lua context to be passed as the first argument, us
 
 
 
-`SetValue` has been reimplemented now require the context as its first argument.
+`SetValue()` has been reimplemented now require the context as its first argument.
 It can also now take a function as an optional last argument, this will be called when SetValue's lerp is finished.
 
 `SetValue(context, variable, value, [transition], [duration], [callback])`
@@ -23,4 +23,4 @@ It can also now take a function as an optional last argument, this will be calle
 All the registry getters and setters have been overridden, now all having an optional first argument for the Lua context.
 This is so `savegame.mod` is automatically detoured like in regular mods, meaning refactoring code only requires adding the new first argument, rather than a bunch of manual string concatenation
 
-This change applies to `ListKeys`, `ClearKey`, and `HasKey` too.
+This change applies to `ListKeys()`, `ClearKey()`, and `HasKey()` too.
