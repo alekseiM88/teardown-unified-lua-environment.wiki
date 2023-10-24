@@ -24,7 +24,7 @@ This is so `savegame.mod` is automatically detoured like in regular mods, meanin
 
 These changes also apply to `ListKeys()`, `ClearKey()`, and `HasKey()` too.
 
-If the context argument is not provided then all the registry functions behave like their unoverridden counterparts.
+If the `context` argument is not provided then all the registry functions behave like their unoverridden counterparts.
 
 ***
 ### New Functions
