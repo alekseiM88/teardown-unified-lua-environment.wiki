@@ -5,7 +5,7 @@
 Rather than using the filename `main.lua` as the main file of your mod, ULE uses the filename `ule_main.lua`.
 Similarly the filename `ule_options.lua` is used instead of `options.lua`.
 
-**For a mod to detected by the ULE and to show up in its mod menu, it _needs_ to have `ule_main.lua` in its root directory.**
+**For a mod to detected by the ULE and to show up in the ULE mod menu, it _needs_ to have `ule_main.lua` in its root directory.**
 
 ***
 ### Overridden Functions
