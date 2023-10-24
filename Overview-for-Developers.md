@@ -22,7 +22,9 @@ It can also now take a function as an optional last argument, this will be calle
 All the registry getters and setters have been overridden, now all having an optional first argument for the Lua context.
 This is so `savegame.mod` is automatically detoured like in regular mods, meaning refactoring code only requires adding the new first argument, rather than a bunch of manual string concatenation
 
-This change applies to `ListKeys()`, `ClearKey()`, and `HasKey()` too.
+These changes also apply to `ListKeys()`, `ClearKey()`, and `HasKey()` too.
+
+If the context argument is not provided then all the registry functions behave like their unoverridden counterparts.
 
 ***
 ### New Functions
@@ -72,4 +74,6 @@ These are variables that are created by the ULE and are available in a mod's glo
 
 `ULE_modKey`  
 This is this mod's key in the `ULE_mods` table.  
-Remember the preferred way to simply index into `ULE_mods` is with `ULE_FindMod(name)`
+Remember that the preferred way to simply index into `ULE_mods` is with `ULE_FindMod(name)`
+
+`ULE_modRegistryKey`
