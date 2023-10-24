@@ -13,7 +13,6 @@ These are the default functions of Teardown's modding API that have been overrid
 Most of these now require the Lua context to be passed as the first argument, usually this will be whatever is assigned to _G.
 
 
-`SetValue` has been reimplemented now require the context as its first argument. It can also now take a function as an optional
-last argument, this will be called when SetValue's lerp is finished.
-
+`SetValue` has been reimplemented now require the context as its first argument.
+It can also now take a function as an optional last argument, this will be called when SetValue's lerp is finished.
 `SetValue(context, variable, value, [transition], [duration], [callback])`
