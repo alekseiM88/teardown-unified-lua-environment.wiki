@@ -2,6 +2,5 @@
 
 
 ### Section One: File Structure
-***
 Rather than using the filename `main.lua` as the main file of your mod, ULE uses the filename `ule_main.lua`.
 Similarly the filename `ule_options.lua` is used instead of `options.lua`
