@@ -40,5 +40,5 @@ The `path` argument is the same as what you would usually give `#include`.
 
 `ULE_FindModNameByULEName(ulename)`  
 A mod in ULE can define a variable called `ULE_name` in its respective 'global' table. This function searches through
-the active mods' global tables and, if a global table has a `ULE_name` variable that matches the supplied string, returns the
-mod's name in the `ULE_mods` table. You should not try to modify `ULE_mods` directly.
+the active mods' global tables and, if a global table has a `ULE_name` variable that matches the supplied string, returns the searched for
+mod's actual name, basically its key in the `ULE_mods` table. You should not try to modify `ULE_mods` directly.
