@@ -24,3 +24,10 @@ All the registry getters and setters have been overridden, now all having an opt
 This is so `savegame.mod` is automatically detoured like in regular mods, meaning refactoring code only requires adding the new first argument, rather than a bunch of manual string concatenation
 
 This change applies to `ListKeys()`, `ClearKey()`, and `HasKey()` too.
+
+***
+### New Functions
+All new functions in the ULE are prefixed with "ULE_" and have the rest of their names in pascal case.
+
+`ULE_Lerp(a, b, t)`
+Linear interpolation function, I needed it so I could reimplement `SetValue()` but you can use it too if you want.
