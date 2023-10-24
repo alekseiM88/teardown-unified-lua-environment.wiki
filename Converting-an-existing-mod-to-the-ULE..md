@@ -10,3 +10,6 @@ Similarly the filename `ule_options.lua` is used instead of `options.lua`.
 ***
 ### Overridden Functions
 These are the default functions of Teardown's modding API that have been overridden by the ULE and as such behave differently.
+Most of these now require the Lua context to be passed as the first argument, usually this will be whatever is assigned to _G.
+
+`SetValue(context, variable, value, [transition], [duration], [callback])`
