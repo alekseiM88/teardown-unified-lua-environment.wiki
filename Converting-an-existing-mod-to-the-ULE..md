@@ -35,4 +35,4 @@ Function for linear interpolation, I needed it so I could reimplement `SetValue(
 
 `ULE_IncludeLua(context, path)`  
 `#include` doesn't work at all in ULE, it silently destroys everything, so this function is its replacement.  
-The path argument is the same as what you would usually give `#include`.
+The `path` argument is the same as what you would usually give `#include`.
