@@ -51,4 +51,5 @@ Basically just indexes into the `ULE_mods` table using `name` and returns what i
 
 `ULE_DestroyMod(name)`  
 `name` is used to index into `ULE_mods`. Calls `ULE_OnDestroy()` function on mod at `name` and then nils out that mod's index.  
-Leaving it to hopefully be garbage collected, although if something else is still referencing it then it won't be. This is a problem, I should really try to fix it at some point.
+Leaving it to hopefully be garbage collected, although if something else is still referencing it then it won't be.  
+This is a problem, I should really try to fix it at some point.
