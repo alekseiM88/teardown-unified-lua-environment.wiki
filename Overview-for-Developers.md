@@ -65,3 +65,10 @@ The filenames in `paths` should not have any non-alphanumeric characters, as the
 
 
 There are a few other new functions defined by the ULE, but you probably shouldn't call them yourself.
+
+***
+### Special Variables Available to ULE-Based Mods
+These are variables that are created by the ULE and are available in a mod's global table.
+
+`ULE_modKey`  
+This is this mod's key in the `ULE_mods` table. Remember the preferred way to simply index into `ULE_mods` is with `ULE_FindMod(name)`
