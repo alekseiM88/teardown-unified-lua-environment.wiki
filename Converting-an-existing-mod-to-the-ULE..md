@@ -14,4 +14,4 @@ Most of these now require the Lua context to be passed as the first argument, us
 
 
 `SetValue` has been reimplemented now require the context as its first argument.
-It can also now take a function as an optional last argument, this will be called when SetValue's lerp is finished.\n`SetValue(context, variable, value, [transition], [duration], [callback])`
+It can also now take a function as an optional last argument, this will be called when SetValue's lerp is finished.  `SetValue(context, variable, value, [transition], [duration], [callback])`
