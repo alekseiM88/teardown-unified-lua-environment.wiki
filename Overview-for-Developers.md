@@ -1,4 +1,4 @@
-## This page will give you the run down on most of what the Unified Lua Environment does, as well as some steps on how to convert an existing mod to use the Unified Lua Environment, rather than Teardown's default system.
+## This page will give you the rundown on most of what the Unified Lua Environment does, as well as some ideas on how to convert an existing mod to use the Unified Lua Environment, rather than Teardown's default system.
 
 
 ### File Structure
