@@ -69,6 +69,19 @@ The filenames in `paths` should not have any non-alphanumeric characters, as the
 There are a few other new functions defined by the ULE, but you probably shouldn't call them yourself.
 
 ***
+### New Callbacks
+The ULE adds a few new callbacks that you can use in your mods.
+For a callback function to work in your mod, simply define a function with
+the name of the callback you want to use at the top level of your mod, much like how
+you'd do it with the built-in callbacks.
+
+`ULE_LateInit()`  
+ULE calls this on every mod after every mod's `init()` function has been called.
+
+`ULE_OnDestroy()`  
+ULE calls this on a mod right before it is niled out of `ULE_mods` by the `ULE_DestroyMod()` function.
+
+***
 ### Special Variables Available to ULE-Based Mods
 These are variables that are created by the ULE and are available in a mod's global table.
 
