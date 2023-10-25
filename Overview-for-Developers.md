@@ -2,7 +2,7 @@
 
 
 ### File Structure
-Rather than using the filename `main.lua` to refer to the main script file of a mod, ULE uses the filename `ule_main.lua`.
+Rather than using the filename `main.lua` to refer to the main script file of a mod, the ULE uses the filename `ule_main.lua`.
 Similarly the filename `ule_options.lua` is used instead of `options.lua`.
 
 **For a mod to detected by the ULE and to show up in the ULE mod menu, it _needs_ to have `ule_main.lua` in its root directory.**
@@ -32,12 +32,12 @@ Linear interpolation.
 
 
 `ULE_IncludeLua(context, path)`  
-`#include` doesn't work at all in ULE, it silently breaks everything, so this function is its replacement.  
+`#include` doesn't work at all in the ULE, it silently breaks everything, so this function is its replacement.  
 The `path` argument is the same as what you would usually give `#include`.
 
 
 `ULE_FindModNameByULEName(ulename)`  
-A mod in ULE can define a variable called `ULE_name` in its respective environment table. This function searches through
+A mod in the ULE can define a variable called `ULE_name` in its respective environment table. This function searches through
 the active mods' environment tables and, if an environment table has a `ULE_name` variable that matches the supplied string, returns the searched-for mod's actual name, basically its key in the `ULE_mods` table. You should probably avoid trying to access `ULE_mods` directly.
 
 
@@ -71,10 +71,10 @@ the name of the callback you want to use at the top level of your mod, much like
 you'd do it with the built-in callbacks.
 
 `ULE_LateInit()`  
-ULE calls this on every mod after every mod's `init()` function has been called.
+The ULE calls this on every mod after every mod's `init()` function has been called.
 
 `ULE_OnDestroy()`  
-ULE calls this on a mod right before it is niled out of `ULE_mods` by the `ULE_DestroyMod()` function.
+The ULE calls this on a mod right before it is niled out of `ULE_mods` by the `ULE_DestroyMod()` function.
 
 ***
 ### Special Variables Available to ULE-Based Mods
@@ -90,7 +90,7 @@ This string is used in the overridden versions of all of the registry functions 
 `ULE_modPath`  
 This is the absolute path to this mod's root directory, prefixed with "RAW:" and ending in a forward slash.  
 You'll want to use this string in place of "MOD/" in functions that use the MOD/LEVEL/RAW: notation. Keep in mind that
-functions that use this notation style assume "MOD/" if nothing is specified, so you'll always need to prefix your relative paths with `ULE_modPath` for them to work in ULE.
+functions that use this notation style assume "MOD/" if nothing is specified, so you'll always need to prefix your relative paths with `ULE_modPath` for them to work in the ULE.
 
 `ULE_rawPath`  
 This is just the absolute path to this mod's root directory, with nothing else added to it.  
