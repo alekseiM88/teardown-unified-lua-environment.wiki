@@ -96,4 +96,6 @@ functions that use this notation style assume "MOD/" if nothing is specified, so
 This is just the absolute path to this mod's root directory, with nothing else added to it.  
 You probably don't most use for this, it is mainly here to make deserialization work better.
 
-**Keep in mind that trying to define local variables at the outermost scope of your script will not work.**
+***
+### Downsides
+* Trying to define local variables at the outermost scope of your script will not work.
