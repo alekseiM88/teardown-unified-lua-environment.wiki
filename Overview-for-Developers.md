@@ -19,7 +19,7 @@ It can also now take a function as an optional sixth argument, this will be call
 `SetValue(context, variable, value, [transition], [duration], [callback])`
 ***
 All the registry getters and setters have been overridden, now all having an optional first argument for the Lua context.
-This is so `savegame.mod` is automatically handled like in regular mods, meaning refactoring code only requires adding the new first argument, rather than a bunch of manual string concatenation
+This is so `savegame.mod` is automatically detoured like in regular mods, meaning refactoring code only requires adding the new first argument, rather than a bunch of manual string concatenation
 
 These changes also apply to `ListKeys()`, `ClearKey()`, and `HasKey()` too.
 
