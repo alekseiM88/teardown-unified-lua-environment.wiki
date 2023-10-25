@@ -9,7 +9,7 @@ Similarly the filename `ule_options.lua` is used instead of `options.lua`.
 
 ***
 ### Overridden Functions
-These are functions of Teardown's Lua API that have been overridden by the ULE and as such behave differently.
+These are functions of Teardown's Lua API that have been overridden by the ULE and now behave differently.
 Most of these now require the Lua context to be passed as the first argument, usually this will be whatever is assigned to _G.
 
 
