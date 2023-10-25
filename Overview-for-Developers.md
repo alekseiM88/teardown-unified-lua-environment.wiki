@@ -46,13 +46,13 @@ Like the above but instead of returning the mod's regular name, it returns the m
 
 
 `ULE_FindMod(name)`  
-Basically just indexes into the `ULE_mods` table using `name` and returns what is at that index, nil if there isn't anything at that index.
+Indexes into the `ULE_mods` table using `name` and returns what is at that index, returns nil if there isn't anything at that index.
 
 
 `ULE_DestroyMod(name)`  
 `name` is used to index into `ULE_mods`. Calls `ULE_OnDestroy()` function on mod at `name` and then nils out that mod's index.  
 Leaving it to hopefully be garbage collected, although if something else is still referencing it then it won't be.  
-This is a problem, I should really try to fix it at some point.
+This is a problem, I should really try to fix this at some point.
 
 
 `ULE_InitModListAndDestroySource(context, paths)`  
