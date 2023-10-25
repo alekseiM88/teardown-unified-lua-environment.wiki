@@ -17,14 +17,11 @@ Most of these now require the Lua context to be passed as the first argument, us
 `SetValue()` has been reimplemented and now requires the context as its first argument.
 It can also now take a function as an optional sixth argument, this will be called when SetValue's lerp is finished.  
 `SetValue(context, variable, value, [transition], [duration], [callback])`
-***
+
 All the registry getters and setters have been overridden, now all having an optional first argument for the Lua context.
 This is so `savegame.mod` is automatically detoured like in regular mods, meaning refactoring code only requires adding the new first argument, rather than a bunch of manual string concatenation
 
 These changes also apply to `ListKeys()`, `ClearKey()`, and `HasKey()` too.
-
-If the `context` argument is not provided then all the registry functions behave like their unoverridden counterparts.
-
 ***
 ### New Functions
 All new functions in the ULE are prefixed with "ULE_" and have the rest of their names in pascal case.  
