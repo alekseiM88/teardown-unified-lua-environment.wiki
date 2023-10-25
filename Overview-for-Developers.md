@@ -21,18 +21,18 @@ It can also now take a function as an optional sixth argument, this will be call
 All the registry getters and setters have been overridden, now all having an optional first argument for the Lua context.
 This is so `savegame.mod` is automatically detoured like in regular mods, meaning refactoring code only requires adding the new first argument, rather than a bunch of manual string concatenation
 
-These changes also apply to `ListKeys()`, `ClearKey()`, and `HasKey()` too.
+These changes also apply to `ListKeys()`, `ClearKey()`, and `HasKey()`.
 ***
 ### New Functions
-All new functions in the ULE are prefixed with "ULE_" and have the rest of their names in pascal case.  
+All functions added with the ULE are prefixed with "ULE_" and have the rest of their names in pascal case.  
 
 
 `ULE_Lerp(a, b, t)`  
-Function for linear interpolation, I needed it so I could reimplement `SetValue()` but you can use it too if you want.
+Linear interpolation.
 
 
 `ULE_IncludeLua(context, path)`  
-`#include` doesn't work at all in ULE, it silently destroys everything, so this function is its replacement.  
+`#include` doesn't work at all in ULE, it silently breaks everything, so this function is its replacement.  
 The `path` argument is the same as what you would usually give `#include`.
 
 
