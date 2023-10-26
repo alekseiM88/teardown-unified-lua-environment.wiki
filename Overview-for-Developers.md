@@ -50,7 +50,7 @@ Indexes into the `ULE_mods` table using `name` and returns what is at that index
 
 
 `ULE_DestroyMod(name)`  
-Calls `ULE_OnDestroy()` function on mod at `name` in the `ULE_mods` table and then nils out that mod's index, as well as all of the indices of that mod's environment table.  
+Calls `ULE_OnDestroy()` function on mod at `name` in the `ULE_mods` table and then nils out that mod's index as well as all of the indices of that mod's environment table.  
 
 
 `ULE_InitModListAndDestroySource(context, paths)`  
