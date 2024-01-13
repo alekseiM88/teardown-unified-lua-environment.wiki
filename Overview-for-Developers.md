@@ -53,7 +53,7 @@ Indexes into the `ULE_mods` table using `name` and returns what is at that index
 Calls `ULE_OnDestroy()` function on mod at `name` in the `ULE_mods` table and then nils out that mod's index as well as all of the indices of that mod's environment table.  
 
 
-`ULE_InitModListAndDestroySource(context, paths)`  
+`ULE_InitModListAndDestroySource(context, paths)` **DON'T USE THIS! IT BREAKS MOD HOTLOADING! LOOK AT ULE3D'S CODE TO SEE HOW THIS SORT OF THING SHOULD BE DONE!**
 By far the most interesting addition. With this you can effectively have mutliple disparate mods as a single 'real' mod.  
 `paths` is a table where the keys are the names of the mods you're starting, and the values are the Lua file paths relative to the `ule_main.lua` file. Each file pointed to by `paths` is treated like its own `ule_main.lua` file and lives as its own mod.  
 The filenames in `paths` should not have any non-alphanumeric characters, as they will be used to create their savegame registry keys
